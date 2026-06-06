@@ -1,0 +1,68 @@
+```gitignore
+# Build folders
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# NuGet
+packages/
+*.nupkg
+.nuget/
+
+# Test Results
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+
+# Publish
+publish/
+artifacts/
+
+# Environment files
+.env
+.env.*
+
+# ASP.NET Core secrets
+secrets.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# MongoDB local files
+data/
+mongodb-data/
+
+# Generated files
+*.cache
+*.tmp
+
+# ReSharper
+_ReSharper*/
+*.DotSettings.user
+
+# Azure
+.azure/
+
+# Docker
+docker-compose.override.yml
+
+# Optional: Ignore appsettings containing local secrets
+appsettings.Development.json
+```
