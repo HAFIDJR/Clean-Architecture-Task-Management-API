@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "d:\\my\\Clean Arsitecture Task Managemnt\\src\\TaskManagement.Domain\\TaskManagement.Domain.csproj": {}
+    "D:\\my\\Clean Arsitecture Task Managemnt\\src\\TaskManagement.Domain\\TaskManagement.Domain.csproj": {}
   },
   "projects": {
-    "d:\\my\\Clean Arsitecture Task Managemnt\\src\\TaskManagement.Domain\\TaskManagement.Domain.csproj": {
+    "D:\\my\\Clean Arsitecture Task Managemnt\\src\\TaskManagement.Domain\\TaskManagement.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "d:\\my\\Clean Arsitecture Task Managemnt\\src\\TaskManagement.Domain\\TaskManagement.Domain.csproj",
+        "projectUniqueName": "D:\\my\\Clean Arsitecture Task Managemnt\\src\\TaskManagement.Domain\\TaskManagement.Domain.csproj",
         "projectName": "TaskManagement.Domain",
-        "projectPath": "d:\\my\\Clean Arsitecture Task Managemnt\\src\\TaskManagement.Domain\\TaskManagement.Domain.csproj",
+        "projectPath": "D:\\my\\Clean Arsitecture Task Managemnt\\src\\TaskManagement.Domain\\TaskManagement.Domain.csproj",
         "packagesPath": "C:\\Users\\spvrn\\.nuget\\packages\\",
-        "outputPath": "d:\\my\\Clean Arsitecture Task Managemnt\\src\\TaskManagement.Domain\\obj\\",
+        "outputPath": "D:\\my\\Clean Arsitecture Task Managemnt\\src\\TaskManagement.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\spvrn\\AppData\\Roaming\\NuGet\\NuGet.Config",

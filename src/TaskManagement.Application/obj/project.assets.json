@@ -545,11 +545,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "d:\\my\\Clean Arsitecture Task Managemnt\\src\\TaskManagement.Application\\TaskManagement.Application.csproj",
+      "projectUniqueName": "D:\\my\\Clean Arsitecture Task Managemnt\\src\\TaskManagement.Application\\TaskManagement.Application.csproj",
       "projectName": "TaskManagement.Application",
-      "projectPath": "d:\\my\\Clean Arsitecture Task Managemnt\\src\\TaskManagement.Application\\TaskManagement.Application.csproj",
+      "projectPath": "D:\\my\\Clean Arsitecture Task Managemnt\\src\\TaskManagement.Application\\TaskManagement.Application.csproj",
       "packagesPath": "C:\\Users\\spvrn\\.nuget\\packages\\",
-      "outputPath": "d:\\my\\Clean Arsitecture Task Managemnt\\src\\TaskManagement.Application\\obj\\",
+      "outputPath": "D:\\my\\Clean Arsitecture Task Managemnt\\src\\TaskManagement.Application\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\spvrn\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -566,8 +566,8 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "d:\\my\\Clean Arsitecture Task Managemnt\\src\\TaskManagement.Domain\\TaskManagement.Domain.csproj": {
-              "projectPath": "d:\\my\\Clean Arsitecture Task Managemnt\\src\\TaskManagement.Domain\\TaskManagement.Domain.csproj"
+            "D:\\my\\Clean Arsitecture Task Managemnt\\src\\TaskManagement.Domain\\TaskManagement.Domain.csproj": {
+              "projectPath": "D:\\my\\Clean Arsitecture Task Managemnt\\src\\TaskManagement.Domain\\TaskManagement.Domain.csproj"
             }
           }
         }

@@ -13,3 +13,4 @@ D:\my\Clean Arsitecture Task Managemnt\src\TaskManagement.Application\obj\Debug\
 D:\my\Clean Arsitecture Task Managemnt\src\TaskManagement.Application\obj\Debug\net8.0\refint\TaskManagement.Application.dll
 D:\my\Clean Arsitecture Task Managemnt\src\TaskManagement.Application\obj\Debug\net8.0\TaskManagement.Application.pdb
 D:\my\Clean Arsitecture Task Managemnt\src\TaskManagement.Application\obj\Debug\net8.0\ref\TaskManagement.Application.dll
+D:\my\Clean Arsitecture Task Managemnt\src\TaskManagement.Application\obj\Debug\net8.0\TaskManagement.Application.sourcelink.json

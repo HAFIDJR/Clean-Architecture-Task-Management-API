@@ -10,3 +10,4 @@ D:\my\Clean Arsitecture Task Managemnt\src\TaskManagement.Domain\obj\Debug\net8.
 D:\my\Clean Arsitecture Task Managemnt\src\TaskManagement.Domain\obj\Debug\net8.0\TaskManagement.Domain.pdb
 D:\my\Clean Arsitecture Task Managemnt\src\TaskManagement.Domain\obj\Debug\net8.0\ref\TaskManagement.Domain.dll
 D:\my\Clean Arsitecture Task Managemnt\src\TaskManagement.Domain\obj\Debug\net8.0\TaskManagement.Domain.csproj.AssemblyReference.cache
+D:\my\Clean Arsitecture Task Managemnt\src\TaskManagement.Domain\obj\Debug\net8.0\TaskManagement.Domain.sourcelink.json

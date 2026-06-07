@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "FUj3VedtMlQ=",
+  "dgSpecHash": "tdW2vfU9bfU=",
   "success": true,
-  "projectFilePath": "d:\\my\\Clean Arsitecture Task Managemnt\\src\\TaskManagement.Domain\\TaskManagement.Domain.csproj",
+  "projectFilePath": "D:\\my\\Clean Arsitecture Task Managemnt\\src\\TaskManagement.Domain\\TaskManagement.Domain.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\spvrn\\.nuget\\packages\\mongodb.bson\\2.23.1\\mongodb.bson.2.23.1.nupkg.sha512",
     "C:\\Users\\spvrn\\.nuget\\packages\\system.memory\\4.5.5\\system.memory.4.5.5.nupkg.sha512",

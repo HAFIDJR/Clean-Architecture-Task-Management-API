@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "1OkNZBuSFV0=",
+  "dgSpecHash": "9OZtwWwydic=",
   "success": true,
-  "projectFilePath": "d:\\my\\Clean Arsitecture Task Managemnt\\src\\TaskManagement.Infrastructure\\TaskManagement.Infrastructure.csproj",
+  "projectFilePath": "D:\\my\\Clean Arsitecture Task Managemnt\\src\\TaskManagement.Infrastructure\\TaskManagement.Infrastructure.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\spvrn\\.nuget\\packages\\automapper\\12.0.1\\automapper.12.0.1.nupkg.sha512",
     "C:\\Users\\spvrn\\.nuget\\packages\\automapper.extensions.microsoft.dependencyinjection\\12.0.1\\automapper.extensions.microsoft.dependencyinjection.12.0.1.nupkg.sha512",
